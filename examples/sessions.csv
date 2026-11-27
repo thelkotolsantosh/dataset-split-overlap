@@ -1,0 +1,7 @@
+entity,split
+device-A,train
+device-B,train
+device-A,train
+device-C,test
+device-A,test
+device-D,validation
