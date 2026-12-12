@@ -1,0 +1,6 @@
+entity,split
+A,train
+A,test
+A,validation
+A,train
+B,test
